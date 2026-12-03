@@ -395,3 +395,8 @@ Notes:
 - AI credit kept: desktop footer, About page, and under every in-game picture.
 - Local: 156 e2e (1 new check, fixed for phones). Draft 6b0a503b5c098d75d37efb17: credits + resume 10/10. 6 test guests removed (24 accounts).
 - Published 28 Nov 2026 04:20 UTC (27 Nov 11:20 PM, New York) on user request: deploy 6b0a503b5c098d75d37efb17 restored to mybiblegem.com; all 99 files match by md5. Live tests 40/40 (credits, share, recorded narration, rewrites, guest save prompt, remove-two placement, resume; desktop + Pixel 7). 28 test guests removed; 24 accounts, owner present, 1,323 published questions. Live-watch baseline updated.
+
+## 2026-12-02 — Daily check database access fixed
+- The Supabase dashboard tab now blocks scripted lookups (saved-login protection), so the 1 and 2 Dec checks could not read the questions.
+- New scoped Supabase token saved as a credential (MyBibleGem project only, Database read and write); tests/live-watch/db.sh uses it. Tested: 1,323 questions, 1,323 published, fingerprint matches; 25 accounts, owner present.
+- Baseline "assets" now uses the README method (files listed in the live HTML). Daily automation prompt updated to use db.sh.
