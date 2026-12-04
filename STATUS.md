@@ -406,3 +406,4 @@ Notes:
 - Applied to the live database (migration 20261203000014_donkey_wording.sql); source, generated JSON and setup SQL updated to match. No site publish needed (questions come from the database).
 - Checks: 0 uses left in answer choices, clues, explanations, prompts or hints; unit 104/104; live draft-rewrites 10/10; 8 test guests removed; 25 accounts, owner present; 1,323 published. Baseline questions fingerprint updated.
 - Recorded voices: the changed parts now read with the device voice until re-recorded.
+- Re-recorded the 8 read-aloud parts whose words changed (picture: Kore ×3; sequence: Gacrux ×4; Who Am I? clue: Algieba ×1), checked by speech-to-text (one also by an audio review), uploaded with the temporary uploader and temporary uid-scoped policies (dropped), and added to manifest.json and manifest-next.json with owner approval. Every part of the six questions now has a recording. Live narration-recorded 8/8; test guests removed.
