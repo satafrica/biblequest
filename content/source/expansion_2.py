@@ -371,9 +371,9 @@ SEQUENCES_3 = [
         ("Israel must wander forty years", "Numbers 14:34", ["forty years"]),
     ]),
     ("balaam", "Balaam and the Donkey", 3, [
-        ("Balaam saddles his ass and goes with the princes of Moab", "Numbers 22:21", ["saddled his ass"]),
-        ("The ass sees the angel standing in the way", "Numbers 22:23", ["the ass saw the angel"]),
-        ("The LORD opens the mouth of the ass", "Numbers 22:28", ["opened the mouth of the ass"]),
+        ("Balaam saddles his donkey and goes with the princes of Moab", "Numbers 22:21", ["saddled his ass"]),
+        ("The donkey sees the angel standing in the way", "Numbers 22:23", ["the ass saw the angel"]),
+        ("The LORD opens the mouth of the donkey", "Numbers 22:28", ["opened the mouth of the ass"]),
         ("The LORD opens Balaam's eyes", "Numbers 22:31", ["opened the eyes of Balaam"]),
         ("Balak complains that Balaam has blessed Israel", "Numbers 23:11", ["blessed them altogether"]),
     ]),

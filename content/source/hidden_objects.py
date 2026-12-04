@@ -93,7 +93,7 @@ HIDDEN = {
  "abraham_stars": [
   ("stars", "Find the stars Abram was told to number.", "Genesis 15:5", ["tell the stars"], "God said, Look now toward heaven, and tell the stars, if thou be able to number them (Genesis 15:5).", 1, [[44, 0, 56, 36]]),
   ("tent", "Find the tent door.", "Genesis 18:1", ["tent door"], "Abraham sat in the tent door in the heat of the day (Genesis 18:1).", 1, [[0, 5, 23, 85]]),
-  ("camels", "Find the camels.", "Genesis 12:16", ["camels"], "Abram had sheep, oxen, he asses, menservants, maidservants, she asses and camels (Genesis 12:16).", 2, [[55, 46, 26, 34], [80, 57, 11, 17]]),
+  ("camels", "Find the camels.", "Genesis 12:16", ["camels"], "Abram had sheep, oxen, male and female donkeys, menservants, maidservants and camels (Genesis 12:16).", 2, [[55, 46, 26, 34], [80, 57, 11, 17]]),
  ],
  "joseph_coat": [
   ("coat", "Find Joseph's coat.", "Genesis 37:3", ["coat of many colours"], "Israel made Joseph a coat of many colours (Genesis 37:3).", 1, [[12, 29, 49, 71]]),

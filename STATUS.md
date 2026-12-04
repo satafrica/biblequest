@@ -400,3 +400,9 @@ Notes:
 - The Supabase dashboard tab now blocks scripted lookups (saved-login protection), so the 1 and 2 Dec checks could not read the questions.
 - New scoped Supabase token saved as a credential (MyBibleGem project only, Database read and write); tests/live-watch/db.sh uses it. Tested: 1,323 questions, 1,323 published, fingerprint matches; 25 accounts, owner present.
 - Baseline "assets" now uses the README method (files listed in the live HTML). Daily automation prompt updated to use db.sh.
+
+## 2026-12-03 — "ass" changed to "donkey" (live database, owner request)
+- 6 questions: answer choices (pic-david_goliath-7, pic-triumphal_entry-4, seq-balaam, seq-isaac_sacrifice), the who-balaam clue, and explanations (incl. hid-abraham_stars-camels). Quoted KJV verse text left exactly as written.
+- Applied to the live database (migration 20261203000014_donkey_wording.sql); source, generated JSON and setup SQL updated to match. No site publish needed (questions come from the database).
+- Checks: 0 uses left in answer choices, clues, explanations, prompts or hints; unit 104/104; live draft-rewrites 10/10; 8 test guests removed; 25 accounts, owner present; 1,323 published. Baseline questions fingerprint updated.
+- Recorded voices: the changed parts now read with the device voice until re-recorded.
